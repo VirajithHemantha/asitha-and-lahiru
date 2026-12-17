@@ -22,7 +22,6 @@ export const WEDDING = {
   venue: {
     name: "Green Valley Resort",
     address: "Green Valley Resort, Kurunegala",
-    image: "/Gemini_Generated_Image_vhxsegvhxsegvhxs.jpg",
     mapQuery: "Green Valley Resort, Kurunegala",
     googleMapsLink: "https://maps.app.goo.gl/m9wbgUSpKd9RJ9BRA",
   },

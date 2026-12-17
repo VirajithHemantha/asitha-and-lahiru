@@ -124,7 +124,7 @@ function CountdownTimer() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: i * 0.1, duration: 0.6 }}
-            className="flex aspect-[3/4] flex-col items-center justify-center rounded-2xl px-1 bg-[#fcf8ee] border border-[#b98a2f]/40 shadow-[0_14px_30px_-22px_rgba(120,86,30,0.55),inset_0_1px_0_rgba(255,255,255,0.7)]"
+            className="flex aspect-[3/4] flex-col items-center justify-center rounded-2xl px-1 bg-white border border-[#b98a2f]/40 shadow-[0_14px_30px_-22px_rgba(120,86,30,0.55),inset_0_1px_0_rgba(255,255,255,0.7)]"
           >
             <div className="relative flex h-[1.35em] items-center justify-center overflow-hidden text-[clamp(1.7rem,6.5vw,3.1rem)]">
               <AnimatePresence mode="popLayout" initial={false}>
@@ -558,7 +558,7 @@ export default function WeddingInvitation() {
               id="details"
               className="relative pt-8 md:pt-20 pb-12 md:pb-32 w-full flex flex-col items-center overflow-hidden"
               style={{
-                backgroundImage: 'url("/vintage_paper.png")',
+                backgroundImage: 'linear-gradient(rgba(255,255,255,0.72), rgba(255,255,255,0.72)), url("/vintage_paper.png")',
                 backgroundSize: 'cover',
                 backgroundPosition: 'center',
                 backgroundRepeat: 'no-repeat'
@@ -668,7 +668,7 @@ export default function WeddingInvitation() {
                     transition={{ duration: 0.9 }}
                     className="relative z-20 w-full max-w-[560px] rounded-[28px] p-[1.5px] bg-gradient-to-b from-[#e7cf8c] via-[#b98a2f] to-[#8c6420] shadow-[0_40px_80px_-40px_rgba(120,86,30,0.6)]"
                   >
-                    <div className="relative rounded-[26.5px] bg-[#fcf8ee] px-6 py-10 md:px-12 md:py-12 text-center">
+                    <div className="relative rounded-[26.5px] bg-white px-6 py-10 md:px-12 md:py-12 text-center">
                       <div className="pointer-events-none absolute inset-2.5 rounded-[20px] border border-[#b98a2f]/25" aria-hidden="true" />
                       <div className="pointer-events-none absolute top-5 left-5 h-7 w-7 border-t border-l border-[#b98a2f]/50 rounded-tl-lg" aria-hidden="true" />
                       <div className="pointer-events-none absolute top-5 right-5 h-7 w-7 border-t border-r border-[#b98a2f]/50 rounded-tr-lg" aria-hidden="true" />
@@ -687,7 +687,7 @@ export default function WeddingInvitation() {
                             icon: Clock,
                             latin: "Time",
                             label: "",
-                            value: `Poruwa Ceremony at ${INVITATION.time.ceremony}`,
+                            value: INVITATION.time.ceremony,
                           },
                           {
                             icon: MapPin,
@@ -745,7 +745,7 @@ export default function WeddingInvitation() {
               id="countdown"
               className="relative overflow-hidden px-6 py-12 md:py-20 text-center"
               style={{
-                backgroundImage: 'url("/ChatGPT%20Image%20Jul%2021,%202026,%2006_25_22%20PM.png")',
+                backgroundImage: 'linear-gradient(rgba(255,255,255,0.72), rgba(255,255,255,0.72)), url("/ChatGPT%20Image%20Jul%2021,%202026,%2006_25_22%20PM.png")',
                 backgroundSize: 'cover',
                 backgroundPosition: 'center',
                 backgroundRepeat: 'no-repeat'
@@ -783,7 +783,7 @@ export default function WeddingInvitation() {
               id="venue"
               className="relative py-12 md:py-20 flex flex-col items-center overflow-hidden"
               style={{
-                backgroundImage: 'url("/vintage_paper%20-%20Copy.png")',
+                backgroundImage: 'linear-gradient(rgba(255,255,255,0.72), rgba(255,255,255,0.72)), url("/vintage_paper%20-%20Copy.png")',
                 backgroundSize: 'cover',
                 backgroundPosition: 'center',
                 backgroundRepeat: 'no-repeat'
@@ -817,14 +817,10 @@ export default function WeddingInvitation() {
                   className="grid items-stretch gap-5 sm:gap-8 md:grid-cols-[0.85fr_1.15fr]"
                 >
                   <div className="flex flex-col justify-center">
-                    <div className="flex flex-col items-center gap-3 px-8 py-9 text-center bg-[#fcf8ee] border border-[#b98a2f]/35 rounded-[26px_26px_18px_18px] shadow-[0_16px_36px_-26px_rgba(120,86,30,0.45)]">
-                      <img
-                        src={INVITATION.venue.image}
-                        alt={INVITATION.venue.name}
-                        loading="lazy"
-                        draggable={false}
-                        className="mb-2 w-full max-w-[440px] select-none rounded-2xl opacity-95"
-                      />
+                    <div className="flex flex-col items-center gap-3 px-8 py-9 text-center bg-white border border-[#b98a2f]/35 rounded-[26px_26px_18px_18px] shadow-[0_16px_36px_-26px_rgba(120,86,30,0.45)]">
+                      <span className="mb-2 grid h-14 w-14 place-items-center rounded-full border border-[#b98a2f]/50 bg-[#b98a2f]/10" aria-hidden="true">
+                        <MapPin className="h-6 w-6 text-[#b98a2f]" />
+                      </span>
                       <div className="flex flex-col gap-1">
                         <span className="label-latin text-[0.62rem] uppercase tracking-[0.3em] text-[#b98a2f]">
                           Venue
@@ -869,7 +865,7 @@ export default function WeddingInvitation() {
               id="rsvp"
               className="relative overflow-hidden px-6 py-14 md:py-24"
               style={{
-                backgroundImage: 'url("/ChatGPT%20Image%20Jul%2021,%202026,%2006_25_22%20PM%20-%20Copy.png")',
+                backgroundImage: 'linear-gradient(rgba(255,255,255,0.72), rgba(255,255,255,0.72)), url("/ChatGPT%20Image%20Jul%2021,%202026,%2006_25_22%20PM%20-%20Copy.png")',
                 backgroundSize: 'cover',
                 backgroundPosition: 'center',
                 backgroundRepeat: 'no-repeat'
@@ -906,7 +902,7 @@ export default function WeddingInvitation() {
                   </div>
 
                 <form
-                  className="relative rounded-[122px_122px_24px_24px] px-6 pb-10 pt-16 sm:px-12 sm:pt-20 text-left bg-[#fcf8ee]/95 backdrop-blur-sm"
+                  className="relative rounded-[122px_122px_24px_24px] px-6 pb-10 pt-16 sm:px-12 sm:pt-20 text-left bg-white/95 backdrop-blur-sm"
                   onSubmit={handleRsvpSubmit}
                 >
                   <div
@@ -928,7 +924,7 @@ export default function WeddingInvitation() {
                         setRsvpStatus("idle");
                         setRsvpForm((prev) => ({ ...prev, name: e.target.value }));
                       }}
-                      className="w-full px-4 py-3 rounded-[10px] bg-[#fcf8ee] border border-[#b98a2f]/45 text-[#5a4a33] placeholder:text-[#b9a888] focus:outline-none focus:border-[#8c6420] focus:ring-1 focus:ring-[#b98a2f]/40 transition-colors"
+                      className="w-full px-4 py-3 rounded-[10px] bg-white border border-[#b98a2f]/45 text-[#5a4a33] placeholder:text-[#b9a888] focus:outline-none focus:border-[#8c6420] focus:ring-1 focus:ring-[#b98a2f]/40 transition-colors"
                       required
                     />
                   </div>
@@ -1135,7 +1131,7 @@ export default function WeddingInvitation() {
 
 
 
-            <footer className="relative w-full overflow-hidden bg-[linear-gradient(180deg,#3a2a14_0%,#2a1e0e_100%)] px-6 pt-16 pb-10 md:pt-24 md:pb-12 text-center">
+            <footer className="relative w-full overflow-hidden bg-[linear-gradient(180deg,#ffffff_0%,#fbf5e6_100%)] px-6 pt-16 pb-10 md:pt-24 md:pb-12 text-center">
               <div className="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-[#d8b45f] to-transparent" aria-hidden="true" />
               <div
                 className="pointer-events-none absolute left-1/2 top-0 -translate-x-1/2 w-[520px] h-[260px] rounded-b-full bg-[#d8b45f]/10 blur-3xl"
@@ -1149,24 +1145,24 @@ export default function WeddingInvitation() {
                 transition={{ duration: 1 }}
                 className="relative mx-auto max-w-xl"
               >
-                <span className="label-latin mb-3 block text-[0.66rem] uppercase tracking-[0.34em] text-[#d8b45f]/80">
+                <span className="label-latin mb-3 block text-[0.66rem] uppercase tracking-[0.34em] text-[#b98a2f]">
                   Thank You
                 </span>
-                <h2 className="font-bold text-[clamp(2.2rem,6vw,3.4rem)] leading-tight bg-gradient-to-b from-[#f3dfa6] via-[#d8b45f] to-[#b98a2f] bg-clip-text text-transparent">
+                <h2 className="font-bold text-[clamp(2.2rem,6vw,3.4rem)] leading-tight bg-gradient-to-b from-[#d8b45f] via-[#b98a2f] to-[#8c6420] bg-clip-text text-transparent">
                   With Love &amp; Gratitude
                 </h2>
                 <div className="mt-4 flex items-center justify-center gap-3" aria-hidden="true">
                   <div className="h-px w-12 bg-gradient-to-r from-transparent to-[#d8b45f]" />
-                  <div className="w-2 h-2 rotate-45 bg-gradient-to-b from-[#f3dfa6] to-[#b98a2f]" />
+                  <div className="w-2 h-2 rotate-45 bg-gradient-to-b from-[#d8b45f] to-[#8c6420]" />
                   <div className="h-px w-12 bg-gradient-to-l from-transparent to-[#d8b45f]" />
                 </div>
 
-                <p className="mx-auto mt-6 max-w-[42ch] leading-[1.9] text-[#e9dcc0]/80">
+                <p className="mx-auto mt-6 max-w-[42ch] leading-[1.9] text-[#6b5a40]">
                   The most beautiful day of our story will be made even more meaningful by your presence. Thank you for being part of our journey.
                 </p>
 
                 <div className="mx-auto mt-10 inline-flex flex-col items-center rounded-[90px_90px_18px_18px] border border-[#d8b45f]/35 bg-[#d8b45f]/[0.06] px-10 pt-8 pb-6">
-                  <p className="flex items-center text-[1.6rem] md:text-[2rem] font-bold text-[#f3dfa6] leading-tight">
+                  <p className="flex items-center text-[1.6rem] md:text-[2rem] font-bold text-[#8c6420] leading-tight">
                     {INVITATION.couple.groom}
                     <motion.span
                       animate={{ scale: [1, 1.15, 1] }}
@@ -1179,23 +1175,23 @@ export default function WeddingInvitation() {
                     {INVITATION.couple.bride}
                   </p>
                   <span className="my-3 h-px w-10 bg-[#d8b45f]/60" aria-hidden="true" />
-                  <p className="countdown-number tracking-[0.3em] text-sm text-[#d8b45f]">
+                  <p className="countdown-number tracking-[0.3em] text-sm text-[#8c6420]">
                     {INVITATION.date.displayNumeric}
                   </p>
                 </div>
               </motion.div>
 
               <div className="relative mx-auto mt-14 max-w-xl border-t border-[#d8b45f]/20 pt-6 space-y-2">
-                <p className="label-latin inline-flex items-center gap-1.5 text-[0.65rem] tracking-[0.3em] uppercase text-[#e9dcc0]/50">
+                <p className="label-latin inline-flex items-center gap-1.5 text-[0.65rem] tracking-[0.3em] uppercase text-[#8a7a60]">
                   © 2027 · Made with
                   <Heart className="w-3 h-3 text-[#d8b45f] fill-[#d8b45f]" aria-label="love" />
                 </p>
-                <p className="label-latin text-[0.65rem] tracking-[0.15em] text-[#e9dcc0]/50">
+                <p className="label-latin text-[0.65rem] tracking-[0.15em] text-[#8a7a60]">
                   Want a wedding website like this? Create yours with{" "}
                   <a
                     target="_blank"
                     rel="noreferrer"
-                    className="text-[#d8b45f] hover:text-[#f3dfa6] underline underline-offset-4 transition-colors"
+                    className="text-[#8c6420] hover:text-[#b98a2f] underline underline-offset-4 transition-colors"
                     href="https://wa.me/94707819074"
                   >
                     invitemint
