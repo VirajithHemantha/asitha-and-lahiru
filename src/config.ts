@@ -28,7 +28,6 @@ export const WEDDING = {
   rsvpContacts: ["0712199430", "0772685831"],
 } as const;
 
-// Paste the Web App URL from Apps Script (Deploy > New deployment > Web app) here.
-// It can also be set as VITE_GOOGLE_SCRIPT_URL in Vercel's environment variables.
+// Google Apps Script Web App that saves RSVPs and wishes (source: google-apps-script/Code.gs).
 export const GOOGLE_SCRIPT_URL: string =
-  import.meta.env.VITE_GOOGLE_SCRIPT_URL || "PASTE_YOUR_APPS_SCRIPT_WEB_APP_URL_HERE";
+  "https://script.google.com/macros/s/AKfycbyNNGYHKp8pd9aBHiN2SpoyWYsWmXQermgfBOp8D0oPhGklJv6_enPPd4cgcDFF7KEw/exec";
